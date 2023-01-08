@@ -6,13 +6,13 @@ App developers can safely add the keys into **Skater Private Keys Depot**, and t
 
 First, we must warn that Skater Private Keys Depot system is useful for .NET apps only. You can manage keys by using online interface. Also, you can manipulate your stored keys inside your application source code. Let’s take a look at the online interface.
 
-**Name **Name identifier of the Key. The Name uniquely identifies a key in Private Keys Depot. Must be no longer than 128 characters. Accepts alphanumeric characters and the _ char only. The names must be unique and do not start with a number.
+**Name** Name identifier of the Key. The Name uniquely identifies a key in Private Keys Depot. Must be no longer than 128 characters. Accepts alphanumeric characters and the _ char only. The names must be unique and do not start with a number.
 
-**Key **Key itself. The value cryptographically encoded. Must be no longer than 1024 characters.
+**Key** Key itself. The value cryptographically encoded. Must be no longer than 1024 characters.
 
-**Description **Description of the Key. Optional parameter. Must be no longer than 512 characters.
+**Description** Description of the Key. Optional parameter. Must be no longer than 512 characters.
 
-**Password **Key's password of cryptographic encryption for internal system usage. Must be no longer than 128 characters.
+**Password** Key's password of cryptographic encryption for internal system usage. Must be no longer than 128 characters.
 
 **Crypto Algorithm** Key's cryptographic algorithm name. The algorithm is used to encrypt data and provide confidentiality. Depot offers to select an algorithm that will be used for Key encryption. Take one of 3 listed algorithm names:
 
@@ -24,7 +24,7 @@ First, we must warn that Skater Private Keys Depot system is useful for .NET app
 
 **Created** Date and time when the Key first created. Read-only, system generated value
 
-**Updated **Date and time when the Key last updated. Read-only, system generated value
+**Updated** Date and time when the Key last updated. Read-only, system generated value
 
 The interface is useful to modify a key. That defined key then can be easily added, modified, and read to/from Keys Depot within your .NET application.
 
